@@ -1,4 +1,4 @@
-const CACHE_NAME = 'babas-smokehouse-v2';
+const CACHE_NAME = 'babas-smokehouse-v3';
 const CACHE_PREFIX = 'babas-smokehouse-';
 const ASSETS = [
   '/',

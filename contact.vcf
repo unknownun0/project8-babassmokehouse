@@ -3,8 +3,10 @@ VERSION:3.0
 FN:Baba's Smokehouse
 ORG:Baba's Smokehouse
 TEL;TYPE=CELL,VOICE:+639178116076
+TEL;TYPE=CELL,VOICE:+639188361978
 TEL;TYPE=CELL,VOICE:+639565921125
 EMAIL;TYPE=INTERNET:hello@babasmokehouse.com
+EMAIL;TYPE=INTERNET:sales@babasmokehouse.com
 X-SOCIALPROFILE;TYPE=facebook:https://www.facebook.com/BabaSmokehouse
 X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/BabaSmokehouse
 X-SOCIALPROFILE;TYPE=tiktok:https://www.tiktok.com/@BabaSmokehouse
