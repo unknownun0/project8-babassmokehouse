@@ -1,0 +1,21 @@
+{
+  "name": "Baba's Smokehouse",
+  "short_name": "Baba's",
+  "description": "Contact profile for Baba's Smokehouse",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#D6AD60",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "1280x1280",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "shortcuts": []
+}
