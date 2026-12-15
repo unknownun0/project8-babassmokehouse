@@ -1,10 +1,12 @@
-const CACHE_NAME = 'babas-smokehouse-v1';
-const CACHE_PREFIX = 'profile-card-';
+const CACHE_NAME = 'babas-smokehouse-v2';
+const CACHE_PREFIX = 'babas-smokehouse-';
 const ASSETS = [
   '/',
   '/index.html',
   '/manifest.json',
   '/logo.png',
+  '/front.jpg',
+  '/back.png',
   '/contact.vcf'
 ];
 
